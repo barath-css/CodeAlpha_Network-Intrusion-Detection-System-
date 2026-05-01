@@ -1,0 +1,2 @@
+05/01/2026-08:28:56.498837  [**] [1:2100498:7] GPL ATTACK_RESPONSE id check returned root [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 2600:9000:257a:ee00:0018:30b3:e400:93a1:80 -> fd17:625c:f037:0002:aa90:3c25:17ea:8153:50494
+05/01/2026-08:32:03.288286  [**] [1:2100498:7] GPL ATTACK_RESPONSE id check returned root [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 2600:9000:257a:4400:0018:30b3:e400:93a1:80 -> fd17:625c:f037:0002:aa90:3c25:17ea:8153:49482
